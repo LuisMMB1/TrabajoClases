@@ -5,12 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
-    <h1>Hola</h1>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 40px;
+        }
 
-    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos debitis, aperiam 
-    itaque dolore, iusto corrupti perspiciatis officiis dolor, ducimus culpa omnis. Alias 
-    sequi magni adipisci, enim similique possimus culpa assumenda!</p>
+        .perfil {
+            background-color: white;
+            max-width: 400px;
+            margin: auto;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .perfil img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .datos {
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .redes a {
+            display: inline-block;
+            margin: 10px;
+            color: white;
+            background-color: #007bff;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .redes a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="perfil">
+
+        <img src="https://via.placeholder.com/150"
+             alt="Foto de perfil">
+
+        <h1>Luis Montero</h1>
+
+        <p>Estudiante de desarrollo web y apasionado
+        por la tecnología y la programación.</p>
+
+        <div class="datos">
+            <h3>Sobre mí</h3>
+            <p><strong>Edad:</strong> 25 años</p>
+            <p><strong>Ciudad:</strong> Vigo</p>
+            <p><strong>Profesión:</strong> Estudiante</p>
+            <p><strong>Aficiones:</strong> tecnología</p>
+        </div>
+
+        <div class="redes">
+            <a href="https://github.com/" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        </div>
+
+    </div>
 
 </body>
 </html>
